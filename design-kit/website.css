@@ -1,0 +1,147 @@
+.ai-wrap {
+    inline-size: min(calc(100% - 2 * clamp(1rem, 5vw, 4rem)), 72rem);
+    margin-inline: auto;
+}
+.ai-site-header {
+    border-block-end: 1px solid var(--ai-line);
+}
+.ai-site-header .ai-wrap,
+.ai-site-footer .ai-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--ai-space-2) var(--ai-space-6);
+    padding-block: var(--ai-space-3);
+}
+.ai-wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ai-space-2);
+    min-block-size: 44px;
+    color: var(--ai-pine);
+    font-size: 1.125rem;
+    font-weight: 900;
+    text-decoration: none;
+}
+.ai-wordmark::before {
+    content: '';
+    inline-size: 18px;
+    block-size: 18px;
+    border-radius: 4px 70% 4px 70%;
+    background: var(--ai-pine);
+}
+.ai-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--ai-space-4);
+}
+.ai-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+    padding-inline: var(--ai-space-1);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    text-underline-offset: 0.25em;
+    text-decoration-color: transparent;
+}
+.ai-nav a:hover {
+    text-decoration-color: currentColor;
+}
+
+.ai-site-hero {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr;
+    gap: clamp(1.5rem, 5vw, 4rem);
+    margin-block-start: var(--ai-space-8);
+    padding: clamp(1.25rem, 4.5vw, 4rem);
+    border-radius: var(--ai-radius-lg);
+    background-color: var(--ai-mint);
+}
+.ai-site-hero > div {
+    max-inline-size: 36rem;
+}
+.ai-site-hero h1 {
+    color: var(--ai-pine);
+    font-size: clamp(2.25rem, 5.5vw, 4.5rem);
+    margin-block: var(--ai-space-4);
+}
+.ai-site-hero p {
+    font-size: clamp(1rem, 1.7vw, 1.1875rem);
+}
+.ai-site-hero .ai-button {
+    margin-block-start: var(--ai-space-6);
+}
+
+.ai-site-section {
+    margin-block: clamp(3rem, 7vw, 6rem);
+    scroll-margin-block-start: var(--ai-space-6);
+}
+.ai-section-head {
+    display: grid;
+    gap: var(--ai-space-2);
+    max-inline-size: 45rem;
+    margin-block-end: var(--ai-space-6);
+}
+.ai-site-section h2 {
+    font-size: clamp(1.75rem, 4vw, 3rem);
+}
+.ai-site-section :where(.ai-card, .ai-question, .ai-site-callout) p {
+    max-inline-size: 40rem;
+}
+.ai-card .ai-item-label {
+    margin-block: 0 var(--ai-space-3);
+    color: var(--ai-pine);
+    font-weight: 900;
+}
+.ai-faq-grid {
+    display: grid;
+    gap: var(--ai-space-3);
+}
+.ai-question {
+    padding-inline: var(--ai-space-6);
+    border: 1px solid var(--ai-control-border);
+    border-radius: var(--ai-radius-sm);
+    background: var(--ai-canvas);
+}
+.ai-question summary {
+    min-block-size: var(--ai-control-height);
+    padding-block: var(--ai-space-3);
+    color: var(--ai-ink);
+    font-weight: 900;
+    cursor: pointer;
+}
+.ai-question p {
+    padding-block-end: var(--ai-space-4);
+}
+.ai-site-callout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--ai-space-6);
+    padding: clamp(1.25rem, 4vw, 3rem);
+    background: var(--ai-yellow-paper);
+    border-radius: var(--ai-radius-lg);
+}
+.ai-site-callout p {
+    margin-block-start: var(--ai-space-2);
+}
+.ai-site-footer {
+    border-block-start: 1px solid var(--ai-line);
+    font-size: 0.875rem;
+}
+.ai-site-footer a {
+    text-underline-offset: 0.2em;
+}
+
+@media (min-width: 52rem) {
+    .ai-site-hero:has(figure) {
+        grid-template-columns: 1fr minmax(0, 1.1fr);
+    }
+    .ai-site-hero {
+        min-block-size: 31rem;
+    }
+}

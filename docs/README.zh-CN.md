@@ -75,6 +75,10 @@ skills add guokaigdg/animal-island-ui
 3. AI 会反问做什么页面，用一句话回答即可（如「个人博客」「商品列表」「FAQ」）。
 4. 保存 AI 输出的 `index.html`，双击即可预览。
 
+### 使用 Codex 生成离线 HTML 网站和幻灯片
+
+本 fork 提供可复用的 Animal Island 设计套件和 `$animal-island-html` Codex Skill。换电脑安装和跨项目调用示例见 [DESIGN.md](../DESIGN.md#9-codex-skill-安裝與跨專案使用)。
+
 <h2>
     <img src="img/icons/download.svg" width="18" alt="" />
     安装

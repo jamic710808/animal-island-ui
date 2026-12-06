@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animal Island HTML"
+  short_description: "用 Animal Island 設計系統生成可離線的單檔 HTML 網站或簡報"
+  default_prompt: "使用 $animal-island-html，以「社區二手書交換日」為主題生成離線 HTML 網站。"

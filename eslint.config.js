@@ -32,6 +32,15 @@ export default tseslint.config(
     js.configs.recommended,
     ...tseslint.configs.recommended,
 
+    {
+        files: ['design-kit/*.mjs'],
+        languageOptions: { globals: globals.node },
+    },
+    {
+        files: ['design-kit/slides.js'],
+        languageOptions: { globals: globals.browser },
+    },
+
     // 业务源码
     {
         files: ['src/**/*.{ts,tsx}', 'demo/**/*.{ts,tsx}', 'test/**/*.{ts,tsx}'],

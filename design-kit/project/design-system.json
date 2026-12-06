@@ -1,0 +1,45 @@
+{
+    "v": 3,
+    "layout": "files",
+    "createdOnFiles": { "v": 1, "at": "2026-12-06T16:51:05Z" },
+    "title": "Animal Island",
+    "namespace": "AnimalIsland",
+    "libraries": [],
+    "sections": {},
+    "groups": ["Illustrations"],
+    "assetGroups": {
+        "Illustrations": {
+            "name": "Illustrations",
+            "tile": "l",
+            "order": ["18-frog-pond.svg", "21-owl-library.svg", "05-orchard.svg"],
+            "files": {
+                "18-frog-pond.svg": {
+                    "name": "18-frog-pond.svg",
+                    "blob": "9217fdbf1c983cf0805a77b3c07eb194",
+                    "size": 95259,
+                    "type": "image/svg+xml"
+                },
+                "21-owl-library.svg": {
+                    "name": "21-owl-library.svg",
+                    "blob": "72b68e7d585ad329f92abe6ab4cf6f2d",
+                    "size": 87665,
+                    "type": "image/svg+xml"
+                },
+                "05-orchard.svg": {
+                    "name": "05-orchard.svg",
+                    "blob": "b1e3e3eab7c1d50e9498e5e23f938f8b",
+                    "size": 101172,
+                    "type": "image/svg+xml"
+                }
+            }
+        }
+    },
+    "blobs": {},
+    "docs": { "readme": "project/README.md", "sections": [] },
+    "lastChange": {
+        "by": "Codex",
+        "at": "2026-12-06T16:51:05Z",
+        "via": "GitHub · jamic710808/animal-island-ui@f252102",
+        "note": "建立網站與 HTML 簡報共用的權杖、元件樣式與插畫索引。"
+    }
+}

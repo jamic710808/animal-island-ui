@@ -75,6 +75,10 @@ Non-developer and don't want to write code yourself? Use the
 3. The AI asks what page you want — reply in one phrase (e.g. "personal blog", "product list", "FAQ").
 4. Save the `index.html` it returns and double-click to preview.
 
+### Offline HTML websites and slides with Codex
+
+This fork includes a reusable Animal Island design kit and the `$animal-island-html` Codex skill. See [DESIGN.md](./DESIGN.md#9-codex-skill-安裝與跨專案使用) for installation on another computer and examples for invoking the skill from any project.
+
 <h2>
     <img src="./docs/img/icons/download.svg" width="18" alt="" />
     Installation

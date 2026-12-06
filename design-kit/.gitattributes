@@ -1,0 +1,2 @@
+# Asset IDs are derived from the exact uploaded bytes.
+project/_blobs/*.svg binary

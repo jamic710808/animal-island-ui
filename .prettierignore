@@ -14,6 +14,16 @@ docs/one-click-prompt.md
 docs/design-prompts.md
 skills/
 
+# 设计套件的原始插画和本机预览缓存
+design-kit/project/_blobs/
+design-kit/project/api/
+design-kit/project/manifest.json
+design-kit/project/tokens.css
+design-kit/history/
+design-kit/exports/
+design-kit/.artifact-server.json
+design-kit/.sharing.json
+
 # 其它无需格式化的产物
 *.min.js
 *.min.css

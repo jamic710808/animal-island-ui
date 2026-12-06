@@ -1,0 +1,48 @@
+{
+    "lang": "zh-Hant",
+    "title": "把一堂課，搬到島上｜島嶼學習所",
+    "slides": [
+        {
+            "type": "cover",
+            "label": "島嶼學習所",
+            "title": "把一堂課，搬到島上",
+            "text": "用一張觀察卡，把生活周圍的變化帶回教室。",
+            "image": { "asset": "18-frog-pond.svg", "alt": "青蛙、蝸牛與葉片組成的池畔圖案" }
+        },
+        {
+            "type": "cards",
+            "title": "觀察可以從三種感官開始",
+            "items": [
+                { "title": "看", "text": "畫下落葉輪廓，標記你第一次注意到的細節。", "tone": "yellow" },
+                { "title": "聽", "text": "原地安靜一分鐘，記下聲音出現的位置和順序。", "tone": "mint" },
+                { "title": "描述", "text": "用顏色、形狀和數量描述，把推測留到討論時。", "tone": "sand" }
+            ]
+        },
+        {
+            "type": "metrics",
+            "title": "一場活動的時間配置",
+            "items": [
+                { "label": "行前說明", "value": "5 分鐘", "tone": "yellow" },
+                { "label": "分組觀察", "value": "15 分鐘", "tone": "mint" },
+                { "label": "交換紀錄", "value": "10 分鐘", "tone": "sand" }
+            ],
+            "note": "本頁為 30 分鐘課程的示範配置。"
+        },
+        {
+            "type": "split",
+            "label": "教室練習",
+            "title": "從紀錄裡找一個新問題",
+            "steps": [
+                "交換兩張觀察卡，圈出共同發現。",
+                "將推測改寫為可以親自查證的問題。",
+                "決定下次返回哪個地點觀察。"
+            ],
+            "image": { "asset": "21-owl-library.svg", "alt": "貓頭鷹和書籍組成的圖書室插畫" }
+        },
+        {
+            "type": "closing",
+            "title": "下次你想回到哪一站？",
+            "text": "選一個安全、容易再次造訪的地方，帶著問題回去看看。"
+        }
+    ]
+}

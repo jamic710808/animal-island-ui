@@ -1,0 +1,77 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="zh-Hant">
+    <meta charset="utf-8" />
+    <style>
+        body.ai-document {
+            position: relative;
+            min-height: 288px;
+            overflow: hidden;
+        }
+        .cover-title {
+            position: absolute;
+            left: 48px;
+            bottom: 32px;
+            width: 420px;
+        }
+        .cover-title h1 {
+            font-size: 67px;
+            line-height: 0.96;
+        }
+        .cover-title p {
+            margin-top: var(--ai-space-3);
+        }
+        .cover-fields {
+            position: absolute;
+            inset: 24px 0 24px 480px;
+        }
+        .field {
+            position: absolute;
+            border-radius: var(--ai-radius-lg);
+        }
+        .field-main {
+            inset: 48px 112px 0 0;
+            background-color: var(--ai-source-card-teal);
+        }
+        .field-sun {
+            top: 0;
+            right: 55px;
+            width: 145px;
+            height: 145px;
+            border-radius: 50%;
+            background: var(--ai-source-card-yellow);
+        }
+        .field-leaf {
+            right: -20px;
+            bottom: 16px;
+            width: 145px;
+            height: 80px;
+            border-radius: var(--ai-radius-pill);
+            background: var(--ai-pine);
+        }
+        .field-sand {
+            left: 35px;
+            bottom: 18px;
+            width: 130px;
+            height: 45px;
+            border-radius: var(--ai-radius-pill);
+            background: var(--ai-paper);
+        }
+    </style>
+    <body class="ai-document">
+        <!-- ai-source-card-teal 寬色塊搭配暖黃色圓、松綠和紙色膠囊
+       右側錯落的色塊保留左側閱讀區
+       ai-dots 沿用島嶼波點，膠囊呼應原始控制項
+       尺度採 ai-space-3、ai-radius-lg、ai-radius-pill -->
+        <div class="cover-fields" aria-hidden="true">
+            <div class="field field-main ai-dots"></div>
+            <div class="field field-sun"></div>
+            <div class="field field-leaf"></div>
+            <div class="field field-sand"></div>
+        </div>
+        <div class="cover-title">
+            <h1>Animal Island</h1>
+            <p>給網站與 HTML 簡報的島嶼設計系統</p>
+        </div>
+    </body>
+</html>
