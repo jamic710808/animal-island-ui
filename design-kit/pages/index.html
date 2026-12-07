@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hant">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="預覽 Animal Island 設計系統、響應式網站與 HTML 簡報。" />
+        <title>Animal Island｜設計系統與 HTML 展示</title>
+        <style>
+            /* shared styles */
+        </style>
+    </head>
+    <body class="ai-document">
+        <a class="ai-button ai-skip" href="#main">跳至主要內容</a>
+        <header class="portal-header portal-wrap">
+            <a class="portal-brand" href="./">Animal Island</a>
+            <nav aria-label="展示導覽">
+                <a href="#design-system">設計系統</a>
+                <a href="https://github.com/jamic710808/animal-island-ui">GitHub</a>
+            </nav>
+        </header>
+        <main class="portal-wrap" id="main" tabindex="-1">
+            <section class="portal-hero ai-dots" aria-labelledby="hero-title">
+                <div>
+                    <span class="ai-ribbon">網站與 HTML 簡報</span>
+                    <h1 id="hero-title">Animal Island</h1>
+                    <p>一套以奶油紙色、草木色與圓角為基礎的設計系統，讓網頁與投影片使用同一套元件。</p>
+                    <a class="ai-button ai-button--main" href="#design-system">瀏覽設計系統 ↓</a>
+                </div>
+                <figure class="ai-figure">
+                    <img src="./artwork.svg" width="960" height="600" alt="" />
+                </figure>
+            </section>
+            <section class="portal-section" aria-labelledby="examples-title">
+                <h2 id="examples-title">實際範例</h2>
+                <div class="ai-grid">
+                    <article class="ai-card" data-tone="yellow">
+                        <h3 class="ai-subheading">島嶼學習所</h3>
+                        <p>響應式網站，含觀察任務、常見問題與頁面導覽。</p>
+                        <a href="./website.html">預覽網站 →</a>
+                    </article>
+                    <article class="ai-card" data-tone="mint">
+                        <h3 class="ai-subheading">把一堂課，搬到島上</h3>
+                        <p>五頁 HTML 簡報，可用方向鍵切頁，也能以 16:9 列印。</p>
+                        <a href="./slides.html">播放 HTML 簡報 →</a>
+                    </article>
+                </div>
+            </section>
+            <section class="portal-section" id="design-system" aria-labelledby="system-title">
+                <h2 id="system-title">設計系統</h2>
+                <p class="portal-intro">從配色與字型到元件，網站和簡報都引用相同的設計權杖（Design Tokens）。</p>
+                <div class="ai-grid">
+                    <article class="ai-card" data-tone="sand" id="palette">
+                        <h3 class="ai-subheading">色彩角色</h3>
+                        <ul class="swatches">
+                            <li><span style="background: var(--ai-canvas)"></span>奶油畫布</li>
+                            <li><span style="background: var(--ai-paper)"></span>紙色卡面</li>
+                            <li><span style="background: var(--ai-mint)"></span>薄荷襯底</li>
+                            <li><span style="background: var(--ai-source-card-yellow)"></span>暖黃點綴</li>
+                            <li><span style="background: var(--ai-pine)"></span>松綠強調</li>
+                            <li><span style="background: var(--ai-ink)"></span>深棕標題</li>
+                        </ul>
+                    </article>
+                    <article class="ai-card">
+                        <h3 class="ai-subheading">字型與間距</h3>
+                        <p class="portal-type">Aa 島嶼筆記</p>
+                        <p>英數採 Nunito，繁中採系統字型回退。常用間距以 4px 為基準。</p>
+                    </article>
+                    <article class="ai-card" data-tone="mint">
+                        <h3 class="ai-subheading">共用元件</h3>
+                        <div class="portal-controls">
+                            <span class="ai-ribbon">分類緞帶</span>
+                            <a class="ai-button ai-button--main" href="#palette">查看色票</a>
+                        </div>
+                        <p>膠囊按鈕提供按壓回饋，卡片用底色與留白建立層次。</p>
+                    </article>
+                </div>
+                <p class="portal-more">
+                    <a href="https://github.com/jamic710808/animal-island-ui/blob/main/DESIGN.md"
+                        >閱讀 DESIGN.md 與安裝方式 →</a
+                    >
+                </p>
+            </section>
+        </main>
+        <footer class="portal-footer portal-wrap">
+            <span>Animal Island UI</span>
+            <a href="./MIT.txt">插畫與上游授權</a>
+            <a href="./OFL-Nunito.txt">Nunito 字型授權</a>
+        </footer>
+    </body>
+</html>

@@ -77,6 +77,8 @@ Non-developer and don't want to write code yourself? Use the
 
 ### Offline HTML websites and slides with Codex
 
+[Live showcase](https://jamic710808.github.io/animal-island-ui/) · [Design system](https://jamic710808.github.io/animal-island-ui/#design-system) · [Website example](https://jamic710808.github.io/animal-island-ui/website.html) · [HTML slides](https://jamic710808.github.io/animal-island-ui/slides.html)
+
 This fork includes a reusable Animal Island design kit and the `$animal-island-html` Codex skill. See [DESIGN.md](./DESIGN.md#9-codex-skill-安裝與跨專案使用) for installation on another computer and examples for invoking the skill from any project.
 
 <h2>

@@ -1,6 +1,7 @@
 import { readFileSync, realpathSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, extname, isAbsolute, relative, resolve, sep } from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const [mode, inputPath, outputPath, ...extraArgs] = process.argv.slice(2);
 const local = (path) => new URL(path, import.meta.url);
@@ -181,7 +182,7 @@ async function main() {
     console.log(destination);
 }
 
-async function tokenStyles(tokens) {
+export async function tokenStyles(tokens) {
     const declarations = [];
     for (const group of Object.values(tokens)) {
         for (const { name, value } of group?.tokens ?? []) {
@@ -419,7 +420,9 @@ function slides(content, figure, ui) {
     );
 }
 
-main().catch((error) => {
-    console.error(error.message);
-    process.exitCode = 1;
-});
+if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
+    main().catch((error) => {
+        console.error(error.message);
+        process.exitCode = 1;
+    });
+}

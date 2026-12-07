@@ -1,0 +1,107 @@
+.portal-wrap {
+    inline-size: min(72rem, calc(100% - 2 * clamp(1rem, 5vw, 4rem)));
+    margin-inline: auto;
+}
+
+.portal-header,
+.portal-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--ai-space-4);
+    padding-block: var(--ai-space-4);
+}
+
+.portal-header nav,
+.portal-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--ai-space-4);
+}
+
+.portal-brand {
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 900;
+}
+
+.portal-hero {
+    display: grid;
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 4rem);
+    padding: clamp(1.25rem, 5vw, 4rem);
+    background-color: var(--ai-mint);
+    border-radius: var(--ai-radius-lg);
+}
+
+.portal-hero h1 {
+    margin-block: var(--ai-space-4);
+    font-size: clamp(2.5rem, 7vw, 5.75rem);
+    line-height: 1;
+    color: var(--ai-pine);
+}
+
+.portal-hero p {
+    max-inline-size: 28rem;
+}
+.portal-hero .ai-button {
+    margin-block-start: var(--ai-space-6);
+}
+
+.portal-section {
+    margin-block: clamp(2.5rem, 6vw, 5rem);
+}
+.portal-section h2 {
+    font-size: clamp(1.75rem, 4vw, 3rem);
+}
+.portal-section .ai-grid {
+    margin-block-start: var(--ai-space-6);
+}
+.portal-section .ai-card > a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+    margin-block-start: var(--ai-space-2);
+    font-weight: 900;
+}
+
+.portal-intro,
+.portal-controls,
+.portal-more {
+    margin-block-start: var(--ai-space-4);
+}
+.portal-type {
+    color: var(--ai-pine);
+    font-size: 1.75rem;
+    font-weight: 900;
+}
+.swatches {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--ai-space-2);
+    margin: var(--ai-space-4) 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.875rem;
+}
+.swatches li {
+    display: grid;
+    gap: var(--ai-space-1);
+}
+.swatches span {
+    block-size: 30px;
+    border: 1px solid var(--ai-control-border);
+    border-radius: var(--ai-radius-pill);
+}
+.portal-footer {
+    border-block-start: 1px solid var(--ai-line);
+    font-size: 0.875rem;
+}
+
+@media (min-width: 49rem) {
+    .portal-hero {
+        grid-template-columns: 1fr minmax(0, 0.9fr);
+    }
+}

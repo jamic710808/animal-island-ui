@@ -77,6 +77,8 @@ skills add guokaigdg/animal-island-ui
 
 ### 使用 Codex 生成离线 HTML 网站和幻灯片
 
+[在线展示入口](https://jamic710808.github.io/animal-island-ui/) · [设计系统](https://jamic710808.github.io/animal-island-ui/#design-system) · [网站示例](https://jamic710808.github.io/animal-island-ui/website.html) · [HTML 幻灯片](https://jamic710808.github.io/animal-island-ui/slides.html)
+
 本 fork 提供可复用的 Animal Island 设计套件和 `$animal-island-html` Codex Skill。换电脑安装和跨项目调用示例见 [DESIGN.md](../DESIGN.md#9-codex-skill-安裝與跨專案使用)。
 
 <h2>
